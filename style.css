@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #d9f3ef, #e8e3ff);
+  color: #263b49;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.poster {
+  width: min(100%, 650px);
+  padding: 30px;
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  background: #ffffffcc;
+  box-shadow: 0 24px 60px #354b5920;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #e3f5ee;
+  color: #348267;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 12px 0 5px;
+  color: #394a88;
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+header p {
+  margin: 0 0 24px;
+  color: #687984;
+}
+
+.canvas-frame {
+  width: fit-content;
+  max-width: 100%;
+  margin: auto;
+  padding: 10px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #b8e6d2, #c8c5ff);
+}
+
+canvas {
+  display: block;
+  width: min(100%, 480px);
+  height: auto;
+  border-radius: 18px;
+  background: #fffdf7;
+}
+
+footer {
+  margin-top: 18px;
+  color: #71817f;
+  font-size: 0.9rem;
+}
